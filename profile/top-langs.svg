@@ -160,7 +160,7 @@
           data-testid="lang-progress"
           x="0.00"
           y="0"
-          width="119.15"
+          width="119.62"
           height="8"
           fill="#f1e05a"
         />
@@ -168,9 +168,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="119.15"
+          x="119.62"
           y="0"
-          width="82.36"
+          width="81.87"
           height="8"
           fill="#663399"
         />
@@ -178,9 +178,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="201.51"
+          x="201.49"
           y="0"
-          width="44.40"
+          width="44.44"
           height="8"
           fill="#f7931e"
         />
@@ -188,9 +188,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="245.90"
+          x="245.94"
           y="0"
-          width="14.10"
+          width="14.06"
           height="8"
           fill="#e34c26"
         />
@@ -200,22 +200,22 @@
     <g transform="translate(0, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
-      <text data-testid="lang-name" x="15" y="10" class="lang-name">JavaScript 47.66%</text>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">JavaScript 47.85%</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#663399" />
-      <text data-testid="lang-name" x="15" y="10" class="lang-name">CSS 32.94%</text>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">CSS 32.75%</text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#f7931e" />
-      <text data-testid="lang-name" x="15" y="10" class="lang-name">Handlebars 17.76%</text>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">Handlebars 17.78%</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#e34c26" />
-      <text data-testid="lang-name" x="15" y="10" class="lang-name">HTML 1.64%</text>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">HTML 1.63%</text>
     </g>
   </g></g>
   </g>
