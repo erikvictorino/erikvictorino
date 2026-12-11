@@ -160,7 +160,7 @@
           data-testid="lang-progress"
           x="0.00"
           y="0"
-          width="117.62"
+          width="110.37"
           height="8"
           fill="#f1e05a"
         />
@@ -168,9 +168,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="117.62"
+          x="110.37"
           y="0"
-          width="82.89"
+          width="62.35"
           height="8"
           fill="#663399"
         />
@@ -178,21 +178,21 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="200.51"
+          x="172.72"
           y="0"
-          width="46.05"
+          width="43.65"
           height="8"
-          fill="#f7931e"
+          fill="#e34c26"
         />
       
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="246.56"
+          x="216.37"
           y="0"
-          width="13.44"
+          width="33.63"
           height="8"
-          fill="#e34c26"
+          fill="#f7931e"
         />
       
     
@@ -200,22 +200,22 @@
     <g transform="translate(0, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
-      <text data-testid="lang-name" x="15" y="10" class="lang-name">JavaScript 47.05%</text>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">JavaScript 44.15%</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#663399" />
-      <text data-testid="lang-name" x="15" y="10" class="lang-name">CSS 33.16%</text>
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">CSS 24.94%</text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#f7931e" />
-      <text data-testid="lang-name" x="15" y="10" class="lang-name">Handlebars 18.42%</text>
+      <circle cx="5" cy="6" r="5" fill="#e34c26" />
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">HTML 17.46%</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 900ms">
-      <circle cx="5" cy="6" r="5" fill="#e34c26" />
-      <text data-testid="lang-name" x="15" y="10" class="lang-name">HTML 1.38%</text>
+      <circle cx="5" cy="6" r="5" fill="#f7931e" />
+      <text data-testid="lang-name" x="15" y="10" class="lang-name">Handlebars 13.45%</text>
     </g>
   </g></g>
   </g>
